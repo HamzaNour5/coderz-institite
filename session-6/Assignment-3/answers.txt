@@ -1,0 +1,45 @@
+1. h2 font size
+
+Before the fix, the font size was 30px.
+
+Wrong code:
+font-size: 1.5em;
+
+The problem is that em depends on the parent font size.
+
+I changed em to rem because rem depends on the root font size.
+
+Before: 30px
+After: 24px
+
+In both tests, styles.css was loaded, the root font size was 16px and the card font size was 20px.
+
+
+2. Heading colors
+
+Before the fix, h1 and h2 had different colors.
+
+Wrong code:
+color: var(--brnad);
+
+There was also an inline style in h1:
+style="color: tomato;"
+
+I fixed the variable name and removed the inline style.
+
+I changed --brand to red and both headings became red. Then I changed it back to #12546c.
+
+
+3. Paragraph background
+
+Before the fix, all paragraphs inside the card had a yellow background.
+
+Wrong code:
+.course-card p
+
+This selector selects all paragraphs inside the card.
+
+I changed it to:
+.course-card > p
+
+After refreshing the page, only the first paragraph had a yellow background. The day and price paragraphs had no background of their own.
