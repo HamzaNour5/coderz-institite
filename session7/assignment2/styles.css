@@ -1,0 +1,60 @@
+body {
+    background: #F5F3FF;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: #FFFFFF;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    border: 1px solid #DDD6FE;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(109, 40, 217, 0.12);
+}
+
+.badge {
+    display: inline-block;
+    background: #EDE9FE;
+    color: #6D28D9;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+h1 {
+    color: #1F2937;
+    font-size: 28px;
+}
+
+.price {
+    color: #6D28D9;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.description {
+    color: #6B7280;
+    font-size: 16px;
+}
+
+.details {
+    border-top: 1px solid #DDD6FE;
+    padding: 15px 0;
+    color: #1F2937;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.booking {
+    display: block;
+    background: #6D28D9;
+    color: #FFFFFF;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
