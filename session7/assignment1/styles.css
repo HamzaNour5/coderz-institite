@@ -1,0 +1,62 @@
+body {
+    background: #F4F7F8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: #FFFFFF;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    border: 1px solid #12546C;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(18, 84, 108, 0.15);
+}
+
+.badge {
+    display: inline-block;
+    background: #E5F7E8;
+    color: #237A36;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+h1 {
+    color: #12546C;
+    font-size: 30px;
+}
+
+.description {
+    color: #5F6F78;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.buttons a {
+    display: inline-block;
+    padding: 10px 24px;
+    margin: 5px;
+    border: 1px solid #12546C;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.primary {
+    background: #12546C;
+    color: #FFFFFF;
+}
+
+.secondary {
+    background: #FFFFFF;
+    color: #12546C;
+}
+
+.note {
+    color: #5F6F78;
+    font-size: 14px;
+    margin-top: 20px;
+}
