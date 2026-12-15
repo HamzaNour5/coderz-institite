@@ -1,0 +1,103 @@
+body {
+    background: #F4F7F8;
+    font-family: Tahoma, Arial, sans-serif;
+    padding: 30px;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 12px 20px;
+}
+
+.logo {
+    color: #12546C;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.links a {
+    color: #183B42;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.heading {
+    text-align: center;
+    margin: 40px 0;
+}
+
+h1 {
+    color: #183B42;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #64748B;
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    padding: 20px;
+    width: 250px;
+    text-align: right;
+}
+
+.badge {
+    display: inline-block;
+    background: #E0F2F1;
+    color: #12546C;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 0;
+}
+
+h2 {
+    color: #183B42;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.description {
+    color: #64748B;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #12546C;
+    color: #FFFFFF;
+    padding: 10px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
